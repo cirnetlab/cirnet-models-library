@@ -1,0 +1,4 @@
+* Clock period and pulse width in seconds.
+.subckt EDU_CLOCK OUT REF params: HIGH=5 PERIOD=1u WIDTH=500n DELAY=10n
+VCLK OUT REF PULSE(0 {HIGH} {DELAY} 1n 1n {WIDTH} {PERIOD})
+.ends EDU_CLOCK

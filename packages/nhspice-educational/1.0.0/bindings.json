@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "bindings": [
+    {
+      "component": {
+        "library": {
+          "id": "nhspice-educational",
+          "version": "1.0.0",
+          "sha256": "88104d725c99feaa97377c2b088fc6ba71347ed9557e484ecb6202a030c19e6a"
+        },
+        "component_id": "hc08",
+        "revision": "1",
+        "variant": "educational"
+      },
+      "model": "SN74HC08N",
+      "ports": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14"
+      }
+    },
+    {
+      "component": {
+        "library": {
+          "id": "nhspice-educational",
+          "version": "1.0.0",
+          "sha256": "88104d725c99feaa97377c2b088fc6ba71347ed9557e484ecb6202a030c19e6a"
+        },
+        "component_id": "led",
+        "revision": "1",
+        "variant": "educational"
+      },
+      "model": "GENERIC_LED",
+      "ports": {
+        "A": "anode",
+        "K": "cathode"
+      }
+    },
+    {
+      "component": {
+        "library": {
+          "id": "nhspice-educational",
+          "version": "1.0.0",
+          "sha256": "88104d725c99feaa97377c2b088fc6ba71347ed9557e484ecb6202a030c19e6a"
+        },
+        "component_id": "clock",
+        "revision": "1",
+        "variant": "educational"
+      },
+      "model": "CLOCK",
+      "ports": {
+        "OUT": "OUT"
+      }
+    },
+    {
+      "component": {
+        "library": {
+          "id": "nhspice-educational",
+          "version": "1.0.0",
+          "sha256": "88104d725c99feaa97377c2b088fc6ba71347ed9557e484ecb6202a030c19e6a"
+        },
+        "component_id": "switch",
+        "revision": "1",
+        "variant": "educational"
+      },
+      "model": "DIGITAL_SWITCH",
+      "ports": {
+        "OUT": "OUT"
+      }
+    },
+    {
+      "component": {
+        "library": {
+          "id": "nhspice-educational",
+          "version": "1.0.0",
+          "sha256": "88104d725c99feaa97377c2b088fc6ba71347ed9557e484ecb6202a030c19e6a"
+        },
+        "component_id": "resistor",
+        "revision": "1",
+        "variant": "educational"
+      },
+      "model": "RESISTOR_AXIAL",
+      "ports": {
+        "A": "first",
+        "B": "second"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+* CIRNET educational CMOS AND gate, native XSPICE digital events.
+.subckt EDU_AND A B Y VDD VSS
+BNORMA an 0 V=v(A,VSS)/max(v(VDD,VSS),2)
+BNORMB bn 0 V=v(B,VSS)/max(v(VDD,VSS),2)
+AIN [an bn] [da db] edu_input
+AGATE [da db] dy edu_and
+AOUT [dy] [yn] edu_output
+BDRIVE yd VSS V=v(yn)*v(VDD,VSS)
+SDRIVE yd Y VDD VSS edu_power
+.model edu_input adc_bridge(in_low=0.3 in_high=0.7 rise_delay=1n fall_delay=1n)
+.model edu_and d_and(rise_delay=8n fall_delay=8n)
+.model edu_output dac_bridge(out_low=0 out_high=1 out_undef=0.5 t_rise=1n t_fall=1n)
+.model edu_power SW(Ron=20 Roff=1e12 Vt=2 Vh=0)
+.ends EDU_AND
+
+* DIP-14 functional layout, with pin 7 GND and pin 14 VDD.
+.subckt EDU_HC08 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14
+X1 p1 p2 p3 p14 p7 EDU_AND
+X2 p4 p5 p6 p14 p7 EDU_AND
+X3 p9 p10 p8 p14 p7 EDU_AND
+X4 p12 p13 p11 p14 p7 EDU_AND
+.ends EDU_HC08

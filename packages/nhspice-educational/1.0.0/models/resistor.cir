@@ -1,0 +1,4 @@
+* Resistance in ohms.
+.subckt EDU_RESISTOR first second params: OHMS=1000
+RCORE first second {OHMS}
+.ends EDU_RESISTOR

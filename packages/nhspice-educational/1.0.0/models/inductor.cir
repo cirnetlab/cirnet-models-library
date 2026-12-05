@@ -1,0 +1,4 @@
+* Inductance in henries.
+.subckt EDU_INDUCTOR first second params: HENRIES=1m
+LCORE first second {HENRIES}
+.ends EDU_INDUCTOR

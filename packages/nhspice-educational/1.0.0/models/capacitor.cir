@@ -1,0 +1,4 @@
+* Capacitance in farads.
+.subckt EDU_CAPACITOR first second params: FARADS=1u
+CCORE first second {FARADS}
+.ends EDU_CAPACITOR
