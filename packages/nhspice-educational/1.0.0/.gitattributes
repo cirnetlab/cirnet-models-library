@@ -1,0 +1,3 @@
+/bindings.json text eol=lf
+/catalog.json text eol=lf
+/models/*.cir text eol=lf
