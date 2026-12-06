@@ -1,0 +1,9 @@
+* CIRNET educational logic-level AND with a 6 ns propagation delay.
+.subckt NV_VDIG_AND_6NS a b y
+Ainputs [a b] [da db] vd_adc
+Agate [da db] dy vd_and
+Aoutput [dy] [y] vd_dac
+.model vd_adc adc_bridge(in_low=1.5 in_high=3.5 rise_delay=1e-9 fall_delay=1e-9)
+.model vd_and d_and(rise_delay=6e-9 fall_delay=6e-9)
+.model vd_dac dac_bridge(out_low=0 out_high=5 out_undef=2.5 t_rise=1e-9 t_fall=1e-9)
+.ends NV_VDIG_AND_6NS

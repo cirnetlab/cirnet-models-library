@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "library": {
+    "id": "nhspice-educational",
+    "version": "1.0.1"
+  },
+  "models": [
+    {
+      "component_id": "hc08",
+      "revision": "1",
+      "variant": "educational",
+      "native_subcircuit": "EDU_HC08",
+      "resource": "models/hc08.cir",
+      "sha256": "0049ff4371cdc3e67f536fa5f6170ecaf9b5be3fd4fd538e5221856fbcf89389",
+      "ports": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14"
+      },
+      "hardware_model": "SN74HC08N"
+    },
+    {
+      "component_id": "led",
+      "revision": "1",
+      "variant": "educational",
+      "native_subcircuit": "EDU_LED",
+      "resource": "models/led.cir",
+      "sha256": "6b66ec38b5782146658bd0528b681cb308016cae09953018aeb3bcdf2dba476a",
+      "ports": {
+        "A": "anode",
+        "K": "cathode"
+      },
+      "hardware_model": "GENERIC_LED"
+    },
+    {
+      "component_id": "clock",
+      "revision": "1",
+      "variant": "educational",
+      "native_subcircuit": "EDU_CLOCK",
+      "resource": "models/clock.cir",
+      "sha256": "186b4ac2d6ae335087b36351949e79197fe6ec5b876111df7749bbda4b425fa7",
+      "ports": {
+        "OUT": "OUT"
+      },
+      "hardware_model": "CLOCK"
+    },
+    {
+      "component_id": "switch",
+      "revision": "1",
+      "variant": "educational",
+      "native_subcircuit": "EDU_SWITCH",
+      "resource": "models/switch.cir",
+      "sha256": "5704adc8bd14e4cba13c84fd8ca1814b7604dda8bd6994e8a53a3bf192532a6a",
+      "ports": {
+        "OUT": "OUT"
+      },
+      "hardware_model": "DIGITAL_SWITCH"
+    },
+    {
+      "component_id": "resistor",
+      "revision": "1",
+      "variant": "educational",
+      "native_subcircuit": "EDU_RESISTOR",
+      "resource": "models/resistor.cir",
+      "sha256": "defcbf38c0a391b7d4ef4c303f5865351ea3b2a5faa83145dcebc502f9e26389",
+      "ports": {
+        "A": "first",
+        "B": "second"
+      },
+      "hardware_model": "RESISTOR_AXIAL"
+    },
+    {
+      "component_id": "capacitor",
+      "revision": "1",
+      "variant": "educational",
+      "native_subcircuit": "EDU_CAPACITOR",
+      "resource": "models/capacitor.cir",
+      "sha256": "ddbea6510a58c3f6929e6e05cdd874a353a7c087c53341986b75ddcdb1c6ce17",
+      "ports": {
+        "A": "first",
+        "B": "second"
+      },
+      "hardware_model": null
+    },
+    {
+      "component_id": "inductor",
+      "revision": "1",
+      "variant": "educational",
+      "native_subcircuit": "EDU_INDUCTOR",
+      "resource": "models/inductor.cir",
+      "sha256": "39a4d6d61f79297dc64710f4dd89d5b16606fd44b6f1fc7fa1a09983b62d917f",
+      "ports": {
+        "A": "first",
+        "B": "second"
+      },
+      "hardware_model": null
+    },
+    {
+      "component_id": "logical-and-6ns",
+      "revision": "1",
+      "variant": "educational",
+      "native_subcircuit": "NV_VDIG_AND_6NS",
+      "resource": "models/logical-and-6ns.cir",
+      "sha256": "1ebe0175d2f2ca3275eff3fb58c124423ac218db184a33ac8892d71d316fd056",
+      "ports": {
+        "A": "a",
+        "B": "b",
+        "Y": "y"
+      },
+      "hardware_model": null
+    }
+  ]
+}

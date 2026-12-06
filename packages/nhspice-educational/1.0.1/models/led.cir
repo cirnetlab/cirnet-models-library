@@ -1,0 +1,5 @@
+* Generic educational diode, with independent illustrative parameters.
+.subckt EDU_LED anode cathode
+DLED anode cathode edu_diode
+.model edu_diode D(IS=1e-18 N=2 RS=8)
+.ends EDU_LED

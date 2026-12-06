@@ -1,0 +1,4 @@
+* Set LEVEL to a trusted logical setting, in volts.
+.subckt EDU_SWITCH OUT REF params: LEVEL=0
+VSW OUT REF DC {LEVEL}
+.ends EDU_SWITCH
